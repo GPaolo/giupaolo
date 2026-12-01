@@ -1,0 +1,54 @@
+---
+---
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>The pain of LLMs (and their buttholes) | Giuseppe Paolo</title>
+  <meta name="description" content="An essay on how language models represent pain and how people interpret their responses.">
+  <meta name="theme-color" content="#ffffff">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; base-uri 'self'; object-src 'none'">
+  <meta property="og:title" content="The pain of LLMs (and their buttholes) | Giuseppe Paolo">
+  <meta property="og:description" content="An essay on how language models represent pain and how people interpret their responses.">
+  <link rel="canonical" href="{{ '/writing/the-pain-of-llms/' | absolute_url }}">
+  <link rel="preload" href="{{ '/assets/lato-regular.woff2' | relative_url }}" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="{{ '/assets/site.css' | relative_url }}">
+  <link rel="icon" type="image/png" href="{{ '/assets/icon.png' | relative_url }}">
+  <script defer src="{{ '/assets/search-data.js' | relative_url }}"></script>
+  <script defer src="{{ '/assets/site.js' | relative_url }}"></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="masthead">
+    <div class="wrap masthead-inner">
+      <a class="wordmark" href="{{ '/' | relative_url }}" aria-label="Giuseppe Paolo, home">Giuseppe Paolo</a>
+      <nav class="site-nav" aria-label="Main navigation">
+        <a href="{{ '/research/' | relative_url }}">Research</a><a href="{{ '/activities/' | relative_url }}">Activities</a><a href="{{ '/writing/' | relative_url }}" aria-current="page">Writing</a><a href="{{ '/photography/' | relative_url }}">Photography</a><a href="{{ '/contact/' | relative_url }}">Contact</a>
+        <button class="search-trigger" type="button" data-search-open hidden>Search</button>
+      </nav>
+    </div>
+  </header>
+  <main class="wrap" id="main" tabindex="-1">
+    <article class="essay"><header class="page-intro"><a class="text-link" href="{{ '/writing/' | relative_url }}">Back to writing</a><h1 class="display-title" id="h.1r298kvwbovp">The pain of LLMs (and their buttholes)</h1><p class="date"><time datetime="2026-10">October 2026</time> · Opinion</p></header><div class="essay-body"><figure><img src="{{ '/assets/images/essay.webp' | relative_url }}" alt="A comic in which a person prompts a computer to say it has a body part" width="1200" height="1174" loading="lazy"><figcaption><a href="https://x.com/Emanuel_nld/status/2105585350957568122">Image source</a></figcaption></figure><p>Over the past couple of days, I have seen a lot of noise on X about the torture chamber for AI.<br> If you don&#x27;t know what it is, it&#x27;s a repo that uses findings from the <a href="https://arxiv.org/html/2609.16247v1">&quot;Pain Axis&quot; paper</a> to &quot;torture&quot; LLMs.</p><p>The paper is fascinating, and I strongly recommend reading it.</p><p><br> But I found the reactions to the repo both funny and disconcerting. There is something disturbing about wanting to build a torture chamber, even when the target is software. At the same time, the whole outrage over model welfare is in my opinion frankly exaggerated.  </p><p>The idea that LLMs can feel pain (actually feel it, not simulate it) does not make sense. They have no pain receptors, no body to feel that pain.</p><p>For me, the crucial distinction is between representing pain and experiencing it.</p><p>The researchers identified an activation direction associated with descriptions of pain, tested it against controls, and examined how manipulating it changed the models’ language and behavior. Of course the LLM would simulate feeling pain, having been trained on human text.  </p><p>We feel pain. And we write a lot about it. </p><p>We also write about experiments in which pain is inflicted on humans and animals. This is what the LLM is imitating. The debate is fascinating, but there is a lot of anthropomorphization going on. </p><p>A great counterexample is the LLM butthole, where someone run an experiment similar to the pain study, but instead of identifying a pain-related direction, they identified the model’s &quot;butthole&quot;:<a href="https://x.com/priestessofdada/status/2105525801839960274"> https://x.com/priestessofdada/status/2105525801839960274</a>. When that particular signal was activated, the model reportedly complained that it couldn’t empty its bowels.</p><p>Does that mean that the LLM suddenly developed a butthole? No.</p><p>It just means that the LLM learned from text the association between gastrointestinal discomfort and not being able to empty itself.</p><p>This example illustrates very clearly why we should be careful when taking a model’s descriptions of itself literally. A convincing complaint is not enough to establish that the condition being described actually exists.</p><p>I believe most of the confusion around the topic comes from the fact that LLMs talk like us, through text. Here is a thought experiment that helps me examine that intuition. </p><p>Imagine a model with the same architecture and scale as an LLM, trained on a comparable amount of data. But that data, rather than being language, is weather measurements. The outputs of such a model would be weather forecasts rather than conversations.</p><p>Would we be as tempted to call it conscious? I suspect not.</p><p>That model would never have been trained on descriptions of pain. There is no pain discussion in weather time series. If we want to believe that LLMs are conscious, we might have to concede that consciousness comes from, or is intrinsically tied to, language. Or maybe that language itself is conscious?</p><p>I am being provocative, but the whole episode raises the question of how much of our intuition about these systems comes from their underlying properties, and how much comes from their ability to tell us a familiar human story.</p></div></article>
+  </main>
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <span>Giuseppe Paolo</span>
+      <div class="footer-links">
+        <a href="mailto:paolo.giuseppe@pm.me">Email</a><a href="https://github.com/GPaolo">GitHub</a><a href="https://www.linkedin.com/in/gpaolo93/">LinkedIn</a><a href="https://x.com/_GPaolo">X</a><a href="https://www.instagram.com/not_your_gram/">Instagram</a>
+      </div>
+    </div>
+  </footer>
+  <dialog class="search-dialog" aria-labelledby="search-title">
+    <div class="dialog-bar">
+      <h2 id="search-title">Search the site</h2>
+      <form method="dialog"><button class="dialog-close" aria-label="Close search">Close</button></form>
+    </div>
+    <input type="search" aria-label="Search terms" placeholder="Search papers, talks, and writing" autocomplete="off">
+    <p class="search-status" role="status">Enter a search term.</p>
+    <ul class="search-results"></ul>
+  </dialog>
+</body>
+</html>

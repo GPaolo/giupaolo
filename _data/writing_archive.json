@@ -1,0 +1,42 @@
+[
+  {
+    "title": "The pain of LLMs (and their buttholes)",
+    "url": "/writing/the-pain-of-llms/",
+    "date": "2026-10-01",
+    "topic": "AI • Opinion",
+    "anchor": "h.p4bdoo5fsju3_l",
+    "image": "/assets/images/writing-1.webp",
+    "width": 1200,
+    "height": 735
+  },
+  {
+    "title": "Why AI Needs a Body: The Case for Embodied Artificial Intelligence",
+    "url": "https://medium.com/@giuseppe.paolo/why-ai-needs-a-body-the-case-for-embodied-artificial-intelligence-79d99e036c4d",
+    "date": "2025-02-01",
+    "topic": "AI • Research",
+    "anchor": "h.zhbus4l284p4_l",
+    "image": "/assets/images/writing-2.webp",
+    "width": 1024,
+    "height": 627
+  },
+  {
+    "title": "TAXONS: Unsupervised Learning and Exploration of Reachable Outcome Spaces",
+    "url": "https://medium.com/@giuseppe.paolo/taxons-unsupervised-learning-and-exploration-of-reachable-outcome-spaces-3dbd9fb5d777",
+    "date": "2024-07-01",
+    "topic": "AI • Research",
+    "anchor": "h.dfgfa5iil04o_l",
+    "image": "/assets/images/writing-3.webp",
+    "width": 861,
+    "height": 481
+  },
+  {
+    "title": "STAX: Autonomously Discovering and Exploiting Sparse Rewards",
+    "url": "https://medium.com/@giuseppe.paolo/stax-autonomously-discovering-and-exploiting-sparse-rewards-fffcc1b5c5ef",
+    "date": "2023-09-01",
+    "topic": "AI • Research",
+    "anchor": "h.27b4nubyaje0_l",
+    "image": "/assets/images/writing-4.webp",
+    "width": 1280,
+    "height": 692
+  }
+]

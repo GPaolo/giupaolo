@@ -1,0 +1,72 @@
+---
+---
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Writing | Giuseppe Paolo</title>
+  <meta name="description" content="Essays and research writing by Giuseppe Paolo.">
+  <meta name="theme-color" content="#ffffff">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; base-uri 'self'; object-src 'none'">
+  <meta property="og:title" content="Writing | Giuseppe Paolo">
+  <meta property="og:description" content="Essays and research writing by Giuseppe Paolo.">
+  <link rel="canonical" href="{{ '/writing/' | absolute_url }}">
+  <link rel="preload" href="{{ '/assets/lato-regular.woff2' | relative_url }}" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="{{ '/assets/site.css' | relative_url }}">
+  <link rel="icon" type="image/png" href="{{ '/assets/icon.png' | relative_url }}">
+  <script defer src="{{ '/assets/search-data.js' | relative_url }}"></script>
+  <script defer src="{{ '/assets/site.js' | relative_url }}"></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="masthead">
+    <div class="wrap masthead-inner">
+      <a class="wordmark" href="{{ '/' | relative_url }}" aria-label="Giuseppe Paolo, home">Giuseppe Paolo</a>
+      <nav class="site-nav" aria-label="Main navigation">
+        <a href="{{ '/research/' | relative_url }}">Research</a><a href="{{ '/activities/' | relative_url }}">Activities</a><a href="{{ '/writing/' | relative_url }}" aria-current="page">Writing</a><a href="{{ '/photography/' | relative_url }}">Photography</a><a href="{{ '/contact/' | relative_url }}">Contact</a>
+        <button class="search-trigger" type="button" data-search-open hidden>Search</button>
+      </nav>
+    </div>
+  </header>
+  <main class="wrap" id="main" tabindex="-1">
+    <header class="page-intro"><h1 class="display-title" id="h.912e7c29epl3">Writing</h1></header>
+  <div class="page-sections">
+    <ul class="writing-list">
+      {% assign entries = site.posts | concat: site.data.writing_archive | sort_natural: 'date' | reverse %}
+      {% for entry in entries %}
+      <li class="writing-entry{% unless entry.image %} text-only{% endunless %}"{% if entry.anchor %} id="{{ entry.anchor | escape }}"{% endif %}>
+        {% if entry.image %}
+        <div class="writing-thumbnail"><img src="{{ entry.image | relative_url | escape }}" alt="" loading="lazy"{% if entry.width and entry.height %} width="{{ entry.width }}" height="{{ entry.height }}"{% endif %}></div>
+        {% endif %}
+        <div>
+          <h2 class="card-title"><a href="{{ entry.url | relative_url | escape }}">{{ entry.title | escape }}</a></h2>
+          <p class="writing-date">{{ entry.date | date: '%b %Y' }}</p>
+          {% if entry.topic %}<p class="writing-category">{{ entry.topic | escape }}</p>{% endif %}
+        </div>
+      </li>
+      {% endfor %}
+    </ul>
+  </div>
+
+  </main>
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <span>Giuseppe Paolo</span>
+      <div class="footer-links">
+        <a href="mailto:paolo.giuseppe@pm.me">Email</a><a href="https://github.com/GPaolo">GitHub</a><a href="https://www.linkedin.com/in/gpaolo93/">LinkedIn</a><a href="https://x.com/_GPaolo">X</a><a href="https://www.instagram.com/not_your_gram/">Instagram</a>
+      </div>
+    </div>
+  </footer>
+  <dialog class="search-dialog" aria-labelledby="search-title">
+    <div class="dialog-bar">
+      <h2 id="search-title">Search the site</h2>
+      <form method="dialog"><button class="dialog-close" aria-label="Close search">Close</button></form>
+    </div>
+    <input type="search" aria-label="Search terms" placeholder="Search papers, talks, and writing" autocomplete="off">
+    <p class="search-status" role="status">Enter a search term.</p>
+    <ul class="search-results"></ul>
+  </dialog>
+</body>
+</html>
