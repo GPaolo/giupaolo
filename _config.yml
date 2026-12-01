@@ -1,0 +1,11 @@
+title: Giuseppe Paolo
+timezone: Europe/Paris
+permalink: /writing/:slug/
+theme: null
+future: false
+defaults:
+  - scope:
+      path: ""
+      type: posts
+    values:
+      layout: post
