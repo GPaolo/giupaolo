@@ -16,8 +16,6 @@
   <link rel="preload" href="{{ '/assets/lato-regular.woff2' | relative_url }}" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="{{ '/assets/site.css' | relative_url }}">
   <link rel="icon" type="image/png" href="{{ '/assets/icon.png' | relative_url }}">
-  <script defer src="{{ '/assets/search-data.js' | relative_url }}"></script>
-  <script defer src="{{ '/assets/site.js' | relative_url }}"></script>
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
@@ -25,8 +23,8 @@
     <div class="wrap masthead-inner">
       <a class="wordmark" href="{{ '/' | relative_url }}" aria-label="Giuseppe Paolo, home">Giuseppe Paolo</a>
       <nav class="site-nav" aria-label="Main navigation">
-        <a href="{{ '/research/' | relative_url }}">Research</a><a href="{{ '/activities/' | relative_url }}">Activities</a><a href="{{ '/writing/' | relative_url }}">Writing</a><a href="{{ '/photography/' | relative_url }}">Photography</a><a href="{{ '/contact/' | relative_url }}" aria-current="page">Contact</a>
-        <button class="search-trigger" type="button" data-search-open hidden>Search</button>
+        <a href="{{ '/' | relative_url }}">Home</a><a href="{{ '/research/' | relative_url }}">Research</a><a href="{{ '/activities/' | relative_url }}">Activities</a><a href="{{ '/writing/' | relative_url }}">Writing</a><a href="{{ '/photography/' | relative_url }}">Photography</a><a href="{{ '/contact/' | relative_url }}" aria-current="page">Contact</a>
+
       </nav>
     </div>
   </header>
@@ -37,18 +35,9 @@
     <div class="wrap footer-inner">
       <span>Giuseppe Paolo</span>
       <div class="footer-links">
-        <a href="mailto:paolo.giuseppe@pm.me">Email</a><a href="https://github.com/GPaolo">GitHub</a><a href="https://www.linkedin.com/in/gpaolo93/">LinkedIn</a><a href="https://x.com/_GPaolo">X</a><a href="https://www.instagram.com/not_your_gram/">Instagram</a>
+        <a href="mailto:paolo.giuseppe@pm.me">Email</a><a href="https://scholar.google.com/citations?user=khT6tDsAAAAJ">Google Scholar</a><a href="https://github.com/GPaolo">GitHub</a><a href="https://www.linkedin.com/in/gpaolo93/">LinkedIn</a><a href="https://x.com/_GPaolo">X</a><a href="https://www.instagram.com/not_your_gram/">Instagram</a>
       </div>
     </div>
   </footer>
-  <dialog class="search-dialog" aria-labelledby="search-title">
-    <div class="dialog-bar">
-      <h2 id="search-title">Search the site</h2>
-      <form method="dialog"><button class="dialog-close" aria-label="Close search">Close</button></form>
-    </div>
-    <input type="search" aria-label="Search terms" placeholder="Search papers, talks, and writing" autocomplete="off">
-    <p class="search-status" role="status">Enter a search term.</p>
-    <ul class="search-results"></ul>
-  </dialog>
 </body>
 </html>
